@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o Edivaldo Pereira! 👋
 
-<!--
-**IAEdpython/IAEdpython** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tenho mais de 23 anos de experiência na área de tecnologia e análise de dados, com foco em transformar informações brutas em insights estratégicos para grandes instituições.
 
-Here are some ideas to get you started:
+### 🛠 Habilidades e Ferramentas
+- **Data Analytics & BI:** Power BI, Microsoft Fabric, Pentaho.
+- **Linguagens:** Python, SQL (Oracle), Batch Scripting.
+- **Especialidade:** Criação de dashboards executivos, automação de processos e manutenção de sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 Projeto em Destaque
+- **[Dashboard de Performance de Vendas]:** Um ecossistema completo de BI que monitora KPIs financeiros, metas e logística, alcançando 103% de atingimento global.
+
+### 🎓 Certificações Recentes
+- Especialista em Inteligência Artificial e Automação.
+
+---
+📫 **Como me encontrar:** 
+[LinkedIn](https://www.linkedin.com/in/edivaldopsantos-analist-bi-05-ia)
